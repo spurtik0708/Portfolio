@@ -194,8 +194,11 @@ h2 .hl{color:var(--accent)}
 .skill-card.feature .chip{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:#fff}
 .skill-card.feature .chip:hover{border-color:#ffb03a;color:#ffb03a}
 .cert-list{border-top:1px solid var(--line)}
-.cert{display:flex;gap:20px;align-items:center;padding:22px 14px;border-bottom:1px solid var(--line);border-radius:14px;transition:background .2s,padding-left .2s}
-.cert:hover{background:var(--card);padding-left:22px}
+.cert{display:flex;gap:20px;align-items:center;padding:22px 14px;border-bottom:1px solid var(--line);border-radius:14px;transition:background .2s,padding-left .2s;text-decoration:none;color:inherit}
+a.cert:hover{background:var(--card);padding-left:22px}
+a.cert:hover b{color:var(--accent)}
+.cert .verify{margin-left:auto;flex:none;font-weight:800;font-size:.88rem;color:var(--accent);border:1px solid var(--line);background:var(--card);border-radius:99px;padding:8px 16px;min-height:40px;display:inline-flex;align-items:center;transition:border-color .2s,background .2s,color .2s}
+a.cert:hover .verify{border-color:var(--accent);background:var(--accent);color:#fff}
 .cert .seal{width:54px;height:54px;flex:none;border-radius:16px;display:grid;place-items:center;background:linear-gradient(140deg,var(--chip),var(--bg2));border:1px solid var(--line);font-family:"Clash Display",sans-serif;font-weight:700;color:var(--accent);font-size:1rem}
 .cert b{display:block;font-size:1.06rem}
 .cert span{color:var(--muted);font-size:.92rem}
@@ -272,6 +275,10 @@ footer{padding:34px 0 52px;border-top:1px solid var(--line);color:var(--muted);f
   .contact{padding:54px 24px;border-radius:28px}
   .stat{padding:22px 18px}.stat b{font-size:2rem}
   .case-idx{font-size:2.4rem}
+  .cert{gap:14px;padding:20px 8px}
+  a.cert:hover{padding-left:12px}
+  .cert .seal{width:46px;height:46px;border-radius:13px}
+  .cert .verify{padding:7px 12px;font-size:.82rem}
   .hero-cta{flex-direction:column}.hero-cta .btn{width:100%}
 }
 @media print{
@@ -471,14 +478,14 @@ footer{padding:34px 0 52px;border-top:1px solid var(--line);color:var(--muted);f
 
   <section id="certs" aria-labelledby="certs-h">
     <div class="sec-head reveal"><span class="sec-num">05 · Certifications</span><h2 id="certs-h">Proof, <span class="hl">not just claims</span></h2></div>
-    <p class="sec-sub reveal">Credentials across AI, data and cloud — from the organisations that set the standard.</p>
+    <p class="sec-sub reveal">Credentials across AI, data and cloud — from the organisations that set the standard. Tap any credential to verify it at the source.</p>
     <div class="cert-list reveal">
-      <div class="cert"><div class="seal" aria-hidden="true">An</div><div><b>Claude Certified Developer — Foundations</b><span>Anthropic</span></div><span class="arr" aria-hidden="true">↗</span></div>
-      <div class="cert"><div class="seal" aria-hidden="true">Ms</div><div><b>Microsoft Certified: Azure AI Fundamentals</b><span>Microsoft</span></div><span class="arr" aria-hidden="true">↗</span></div>
-      <div class="cert"><div class="seal" aria-hidden="true">IBM</div><div><b>IBM Machine Learning</b><span>IBM</span></div><span class="arr" aria-hidden="true">↗</span></div>
-      <div class="cert"><div class="seal" aria-hidden="true">G</div><div><b>Google Data Analytics</b><span>Google</span></div><span class="arr" aria-hidden="true">↗</span></div>
-      <div class="cert"><div class="seal" aria-hidden="true">Ci</div><div><b>Cisco AICTE Virtual Internship</b><span>Cisco</span></div><span class="arr" aria-hidden="true">↗</span></div>
-      <div class="cert"><div class="seal" aria-hidden="true">Sf</div><div><b>Salesforce Admin — 4 Super Badges</b><span>Salesforce Trailhead</span></div><span class="arr" aria-hidden="true">↗</span></div>
+      <a class="cert" href="https://www.credly.com/badges/0914970d-5c61-438c-8c08-ae68dd39843b" target="_blank" rel="noopener" aria-label="Verify Claude Certified Developer — Foundations credential on Credly (opens in new tab)"><div class="seal" aria-hidden="true">An</div><div><b>Claude Certified Developer — Foundations</b><span>Anthropic · Credly</span></div><span class="verify">Verify ↗</span></a>
+      <a class="cert" href="https://learn.microsoft.com/api/credentials/share/en-gb/SpurthikGurram-0149/3AE0B4AC97876FA5?sharingId=40375B78253B2815" target="_blank" rel="noopener" aria-label="Verify Microsoft Certified: Azure AI Fundamentals credential on Microsoft Learn (opens in new tab)"><div class="seal" aria-hidden="true">Ms</div><div><b>Microsoft Certified: Azure AI Fundamentals</b><span>Microsoft · Microsoft Learn</span></div><span class="verify">Verify ↗</span></a>
+      <a class="cert" href="https://coursera.org/share/6d7fd4b9a9d14f89db43420a4e24a724" target="_blank" rel="noopener" aria-label="Verify IBM Machine Learning credential on Coursera (opens in new tab)"><div class="seal" aria-hidden="true">IBM</div><div><b>IBM Machine Learning</b><span>IBM · Coursera</span></div><span class="verify">Verify ↗</span></a>
+      <a class="cert" href="https://coursera.org/share/3de88d0bf18a3eda484cd5af2a1926df" target="_blank" rel="noopener" aria-label="Verify Google Data Analytics credential on Coursera (opens in new tab)"><div class="seal" aria-hidden="true">G</div><div><b>Google Data Analytics</b><span>Google · Coursera</span></div><span class="verify">Verify ↗</span></a>
+      <a class="cert" href="https://drive.google.com/file/d/1_UafIn4RQB4q891XML3joSaclhLitnzF/view?usp=sharing" target="_blank" rel="noopener" aria-label="View Cisco AICTE Virtual Internship certificate on Google Drive (opens in new tab)"><div class="seal" aria-hidden="true">Ci</div><div><b>Cisco AICTE Virtual Internship</b><span>Cisco · Certificate</span></div><span class="verify">Verify ↗</span></a>
+      <div class="cert"><div class="seal" aria-hidden="true">Sf</div><div><b>Salesforce Admin — 4 Super Badges</b><span>Salesforce Trailhead</span></div></div>
     </div>
   </section>
 
