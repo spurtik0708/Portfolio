@@ -9,7 +9,7 @@
 
 Personal portfolio of **Spurthik Gurram**, Specialist in Risk Consulting (Data Analytics) at **PwC India**. I build Python and SQL automations for banking reconciliation, audit sampling and exception detection, and Power BI reporting people actually use.
 
-🌐 **Live:** https://spurtik0708.github.io/Portfolio/
+🌐 **Live:** https://spurtik0708.github.io/Portfolio/ · https://spurthik.onrender.com/
 📍 Hyderabad / Mumbai, India — relocating to Hyderabad
 📄 **Résumé:** [`assets/Spurthik_Gurram_Resume.pdf`](assets/Spurthik_Gurram_Resume.pdf)
 ✉️ spurthikgurram708@gmail.com
@@ -97,7 +97,7 @@ python3 -m http.server 8000
 ## Deployment
 
 - **GitHub Pages:** deployed from the `main` branch (root) → https://spurtik0708.github.io/Portfolio/
-- **Render:** static site mirror, auto-deploys from this repository
+- **Render:** https://spurthik.onrender.com/ — static site mirror, auto-deploys from this repository
 
 Every push to `main` updates both.
 
